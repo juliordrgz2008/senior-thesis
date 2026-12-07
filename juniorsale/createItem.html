@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link href="index.css" rel="stylesheet">
+</head>
+
+<body>
+    <div class="headerDiv" id="headerDiv">
+        <h1 class="pageTitle">JUNIOR SALE</h1>
+    </div>
+    <div class="mainDiv" id="mainDiv">
+        <div class="gridThreeColumnsCenter" style="width: 90%; margin-bottom: 5%;">
+            <div></div>
+            <h2>CREATE ITEM</h2>
+            <button style="justify-self: end;" class="button2" type="button" id="backToInventory">Go Back</button>
+        </div>
+        <div id="mainDivSub" class="gridTwoColumns">
+            <div class="flexColumn">
+                <img id="imagePreview" style="width: 200px; height: 200px; object-fit: cover; background-color: #ccc;">
+
+                <input id="imageInput" type="file" accept="image/*">
+            </div>
+            <div class="flexColumn window1" style="gap: 10px;">
+                <h2>New Item</h2>
+                <label>Name</label>
+                <input id="nameInput" type="text">
+                <label>Quantity</label>
+                <input id="quantityInput" type="tel" oninput="this.value = this.value.replace(/[^0-9]/g, '');">
+                <label>Cost</label>
+                <input id="costInput" type="tel" oninput="this.value = this.value.replace(/[^0-9.]/g, '');">
+                <label>Type</label>
+                <select id="typeInput">
+                    <option>Food</option>
+                    <option>Drink</option>
+                </select>
+                <button class="button3" style="text-align: center;" type="button" id="finalButton">Submit</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="create.js"></script>
+</body>
+
+</html>

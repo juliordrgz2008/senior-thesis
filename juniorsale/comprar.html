@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link href="index.css" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="logo.ico">
+</head>
+
+<body>
+    <div class="flexColumn hCenter headerDiv" id="headerDiv">
+        <h1 class="pageTitle">JUNIOR SALE</h1>
+        <a class="tempStorageButton" href="inventory.html" style="font-weight: bold; visibility: hidden;">INVENTORY</a>
+    </div>
+    <div class="mainDiv" id="mainDiv" style="visibility: hidden;">
+        <table style="table-layout: fixed;">
+            <tr>
+                <th class="columnDivision" style="width: 70%;">
+                    <div class="flexCenterColumn">
+                        <div class="searchForDiv">
+                            <div>
+                                <label>Buscar</label>
+                                <input class="comprarInput" type="search" id="searchBar" value="">
+                            </div>
+                            <div>
+                                <label>Pagina</label>
+                                <input class="comprarInput" id="pageSelector" type="number" value="1" min="1" max="9">
+                            </div>
+                        </div>
+
+                        <table id="mainTable" class="studentCatalog">
+                            <thead>
+                                <tr class="header">
+                                    <th width="30%">Name</th>
+                                    <th width="10%">Grade</th>
+                                    <th width="15%">Balance</th>
+                                    <th width="10%">Bolivares</th>
+                                </tr>
+                            </thead>
+                            <tbody id="tableBody">
+                            </tbody>
+                        </table>
+                    </div>
+                </th>
+                <th class="columnDivision" style="width: 30%;">
+                    <div class="flexCenterColumn">
+                        <h2 id="chosenStudent">Seleccione un nombre</h2>
+                        <form id="form">
+                            <input id="sellerID" name="sellerID" hidden>
+                            <input id="buyer" name="buyer" hidden>
+                            <div style="display: flex; flex-direction: column; gap: 20px; align-items: center;">
+                                <div style="display: flex; flex-direction: column;">
+                                    <label>Escoja una accion</label>
+                                    <select id="modeSelect" class="comprarInput">
+                                        <option value="none">Elegir...</option>
+                                        <option value="buy">Comprar</option>
+                                        <option value="pay">Abonar</option>
+                                    </select>
+                                </div>
+                                <div id="comprarDiv" class="hidden lastMenu">
+                                    <label id="productoLabel">Producto</label>
+                                    <select class="comprarInput" id="item" name="item">
+                                        <option>Elegir...</option>
+                                        <optgroup id="comidaGroup" label="Comida">
+                                        <optgroup id="bebidaGroup" label="Bebidas">
+                                        <optgroup id="customGroup" label="Custom">
+                                            <option value="custom">Personalizado</option>
+                                    </select>
+                                    <input class="comprarInput hidden" id="itemName" value="" name="item"
+                                        placeholder="Nombre del Producto">
+                                    <label id="montoLabel">Precio</label>
+                                    <input class="comprarInput" id="cost" name="cost" placeholder="Precio" type="text"
+                                        readonly="true">
+                                    <label id="cantidadLabel">Cantidad</label>
+                                    <input class="comprarInput" type="number" id="quantity" name="quantity" min="1" value="1">
+                                    <label id="prepaidLabel">Prepaid</label>
+                                    <input class="comprarInput" type="checkbox" id="prepaid" name="prepaid">
+                                    <input class="comprarInput" type="submit" id="comprarButton" value="Comprar">
+                                </div>
+                                <button class="comprarInput" type="button" id="finalSubmitButton">Guardar
+                                    cambios</button>
+                                <p class="hidden" id="cargandoLabel">Mandando transacciones...</p>
+                                <div>
+                                    <h2>Transacciones por mandar...</h2>
+                                    <div class="flexCenterColumn">
+                                        <table id="transDisplay" class="pendingTable">
+                                            <thead style="background-color: lightgray;">
+                                                <tr>
+                                                    <th>Buyer</th>
+                                                    <th>Item</th>
+                                                    <th>Cost</th>
+                                                    <th>Quantity</th>
+                                                    <th>Erase?</th>                                                    
+                                                </tr>
+                                            </thead>
+                                            <tbody id="transDisplayBody"></tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </th>
+            </tr>
+        </table>
+
+
+    </div>
+    <script src="comprar.js"></script>
+</body>
+
+</html>
