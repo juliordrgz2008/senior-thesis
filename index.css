@@ -1,0 +1,344 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.pageTitle {
+    padding: 3%;
+    margin: 0;
+    font-size: 300%;
+    text-align: center;
+}
+
+.itemDisplay {
+    flex: 1;
+    display: flex;
+    flex-direction: row; 
+    align-items: center; 
+    justify-content: space-between; 
+    
+    background-color: whitesmoke;
+    padding: 20px;
+    border-radius: 8px;
+    box-sizing: border-box; /* Crucial so padding doesn't break the equal width */
+    text-align: center;
+}
+
+.itemDisplay img {
+    max-width: 150px;       /* Match the width from your HTML */
+    height: 150px;          /* Match the height from your HTML */
+    object-fit: contain;    /* Prevents the ice cream bars from looking squashed */
+    margin-bottom: 10px;
+}
+
+.flex{
+    display: flex;
+}
+
+.visibilityHidden{
+    visibility: hidden;
+}
+
+.vCenter{
+    align-items: center;
+}
+
+.hCenter{
+    justify-content: center;
+}
+
+.quantityButton{
+    padding: 0;
+    width: 30px;
+    aspect-ratio: 1 / 1;
+    border-style:solid;
+    border-width: 0px;
+    box-sizing: border-box;
+}
+
+input.quantitySelector::-webkit-outer-spin-button,
+input.quantitySelector::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.quantitySelector{
+    border: none;
+    height: 24px;
+    width: 40px;
+    font-size: 100%;
+    font-weight: bold;
+    border-bottom: 2px solid transparent;
+    background-color: rgba(0, 0, 0, 0);
+    text-align: center;
+    appearance: textfield;
+    -moz-appearance: textfield;
+    transition: all 0.2s ease;
+}
+
+.quantitySelector:focus{
+    border: none;
+    outline: none;
+    background-color: rgba(255, 255, 255, 1);
+    border-bottom: 2px solid rgb(18, 3, 72);
+    appearance: textfield;
+    -moz-appearance: textfield;
+}
+
+.tempStorageButton{
+    text-align: center;
+    color: white;
+    font-size: 120%;
+}
+
+.headerDiv {
+    color: white;
+    background-color: rgb(18, 3, 72);
+    padding-bottom: 2%;
+}
+
+.columnDivision{
+    vertical-align: top;
+}
+
+.itemEditor{
+    border-radius: 24px;
+    width: 100px;
+}
+
+.quantityEditor{
+    border-radius: 24px;
+    width: 50%;
+    text-align: center;
+}
+
+.window1{
+    background-color: whitesmoke;
+    padding: 10%;
+}
+
+.flexColumn{
+    display: flex;
+    flex-direction: column;
+}
+
+.flexCenterColumn{
+    display: flex;
+    align-content: center;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.flexColumn.window1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.justify-content{
+    justify-content: center;
+}
+
+.pendingTable{
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+.pendingTable *{
+    border: 1px solid black;
+    padding: 8px;
+}
+
+.mainDiv {
+    margin-bottom: 1%;
+    padding-bottom: 1%;
+    margin-top: 1%;
+    padding-top: 1%;
+    margin-right: 10%;
+    margin-left: 10%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: rgb(239, 235, 235);
+}
+
+.mainDivSub {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;     /* Forces all 4 items to stay in one line */
+    align-items: stretch;  /* Makes all boxes the same height regardless of content */
+    justify-content: center;
+    gap: 15px;             /* Adds space between the boxes */
+    margin-top: 1em;
+    margin-bottom: 1em;
+    width: 100%;           /* Ensures it uses the available horizontal space */
+}
+
+.actionDiv {
+    width: 30%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.button2{
+    padding: 3%;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 0;
+    border-style: none;
+    background-color: whitesmoke;
+    transition: all 0.3s ease;
+}
+
+.button3{
+    padding: 3%;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 0;
+    border-style: none;
+    background-color: white;
+    transition: all 0.3s ease;
+}
+
+.button2:hover{
+    background-color: rgb(18, 3, 72);
+    color: whitesmoke;
+    cursor: pointer;
+}
+
+.button3:hover{
+    background-color: rgb(18, 3, 72);
+    color: white;
+    cursor: pointer;
+}
+
+.gridTwoColumns{
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    align-items: center;
+    text-align: center;
+}
+
+.gridThreeColumnsCenter{
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+}
+
+.spaceBetween{
+    justify-content: space-between;
+}
+
+.actionButton {
+    width: 5em;
+    height: 5em;
+    border-radius: 0;
+    border-style: solid;
+    border-color: black;
+}
+
+.loginForm {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    width: 10em;
+}
+
+.loginInput {
+    background-color: white;
+    width: 200%;
+    display: block;
+    height: 3em;
+    border-radius: 24px;
+    border-width: 0px;
+    padding-right: 6%;
+    padding-left: 6%;
+}
+
+.button1 {
+    padding-left: 4%;
+    padding-right: 4%;
+    padding-top: 2%;
+    padding-bottom: 2%;
+    border-radius: 8px;
+    border-style: none;
+    font-weight:700;
+    font-size: 100%;
+    background-color: #2b2296;
+    color: white;
+}
+
+.header {
+    font-weight: bold;
+    border-bottom: 0.5px solid black;
+    text-align: center;
+    background-color: lightgrey;
+}
+
+.searchForDiv {
+    width: 70%;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.searchForDiv * {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 2%;
+}
+
+.lastMenu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.comprarInput{
+    border-radius: 24px;
+    padding-inline: 8px;
+    border-style: solid;
+    border-color: black;
+    border-width: 1px;
+}
+
+.studentCatalog {
+    width: 80%;
+    table-layout: fixed;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+.studentCatalog th,
+.studentCatalog td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+}
+
+.studentCatalog th {
+    background-color: lightgrey;
+    font-weight: bold;
+}
+
+label {
+    font-size: 130%;
+}
+
+
+body {
+    margin: 0;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+.hidden{
+    display: none;
+}
