@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CIC Model United Nations</title>
+    <link href="index.css" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/icon.ico">
+</head>
+
+<body style="background-color: #f6f5e0;">
+    <div id="alert" class="popup hidden">
+        <div class="alert1">
+            <h1 id="errorTitle">Error</h1>
+            <p id="errorText">Las contraseñas no coinciden!</p>
+            <button class="acceptButton" id="acceptButton">Aceptar</button>
+        </div>
+    </div>
+
+    <div class="flex flexCenterH flexCenterV whiteBackground header">
+        <div style="width: 80%;">
+            <img src="assets/logo.png" style="padding: 2%; margin-left: 10%;" width="25%">
+        </div>
+
+        <div style="justify-content: right; width: 180%; gap: 5%; margin-right: 5%;" class="flex flexCenterV bold">
+            <a class="homebarLink" href="index.html"><mark>Home</mark></a>
+            <a class="homebarLink" href="about-us.html"><mark>About us</mark></a>
+            <a class="homebarLink" href="comites.html"><mark>Committees</mark></a>
+            <a class="homebarLink" href="registration.html"><mark>Registration</mark></a>
+            <a class="homebarLink" href="login.html"><mark>Log In</mark></a>
+        </div>
+    </div>
+
+    <div id="loadingDiv" class="popup hidden">
+        <div class="alert1">
+            <h1>Cargando</h1>
+            <p>Por favor esperar un momento...</p>
+        </div>
+    </div>
+
+    <div id="gridCargosDiv" class="popup hidden">
+        <div class="alert2">
+            <h1>Cargos disponibles</h1>
+            <p id="labelText">Escoja un cargo para </p>
+            <div id="gridCargos" class="gridCargos">
+            </div>
+            <h1 id="chosenRoleText">Cargo seleccionado: Ninguno</h1>
+            <button class="acceptButton" id="acceptButtonRole">Aceptar</button>
+        </div>
+    </div>
+
+    <div id="swapAlert" class="superPopup hidden">
+        <div class="alert1">
+            <h1>Aviso!</h1>
+            <p id="swapText"></p>
+            <div class="optionButtonDiv">
+                <button class="optionButton" value="true">Yes</button>
+                <button class="optionButton" value="false">No</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="flex flexCenterV distributeSpaceAround"
+        style="background-color: gray;height: 400px;background-image: url(assets/background.JPG); background-size: cover; background-position: 100% 15%;">
+        <div class="flex flexCenterH" style="width: 50%;">
+            <img style="border-style: none;">
+        </div>
+    </div>
+
+    <div class="titleSection">
+        <p id="titleText" class="outerLabel" style="margin-bottom: 0;">Hola Usuario!</p>
+    </div>
+
+    <div class="textSection2">
+        <h1>Datos de la Cuenta</h1>
+        <table id="accountDataTable">
+            <tr>
+                <th>Correo:</th>
+                <td class="divisor"></td>
+                <td id="emailText"></td>
+            </tr>
+            <tr>
+                <th>Nombre del Faculty:</th>
+                <td class="divisor"></td>
+                <td id="facultyText"></td>
+            </tr>
+            <tr>
+                <th>Nombre del Colegio:</th>
+                <td class="divisor"></td>
+                <td id="schoolText"></td>
+            </tr>
+            <tr>
+                <th>Nombre de la Delegación:</th>
+                <td class="divisor"></td>
+                <td id="delegationText"></td>
+            </tr>
+            <tr>
+                <th>Verificado:</th>
+                <td class="divisor"></td>
+                <td id="verifiedText"></td>
+            </tr>
+            <tr>
+                <th>Tipo de cuenta:</th>
+                <td class="divisor"></td>
+                <td id="typeText"></td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="textSection">
+        <h1>Inscripcción a Comités</h1>
+        <div class="gridContainer">
+            <div class="col">
+                <div id="comiteButtonDiv" class="gridInnerContainer">
+                    <div data-id="5">
+                        <img src="assets/comites/unicef.png">
+                        <p>UNICEF</p>
+                    </div>
+                    <div data-id="4">
+                        <img src="assets/comites/legal.png">
+                        <p>LEGAL</p>
+                    </div>
+                    <div data-id="3">
+                        <img src="assets/comites/ilo.png">
+                        <p>ILO</p>
+                    </div>
+                    <div data-id="2">
+                        <img src="assets/comites/unga.png">
+                        <p>AGH</p>
+                    </div>
+                    <div data-id="1">
+                        <img src="assets/comites/IPCCC.png">
+                        <p>IPCC</p>
+                    </div>
+                    <div data-id="0">
+                        <img src="assets/comites/ogp.png">
+                        <p>JAPANGOV</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <form class="comiteForm">
+                    <label id="noSelection">Escoja un comite.</label>
+                    <label id="noCupo" class="totalHidden">No tienes ningun cupo en este comite.</label>
+                    <div id="siCupo" class="gridDiv totalHidden">
+                        <label>Tus Cupos</label>
+                        <div id="delegateGridDiv" class="gridCupos">
+                        </div>
+                    </div>
+                    <button id="addNewDelegateButton" type="button" class="addNewDelegate totalHidden">Agregar un nuevo
+                        delegado...</button>
+                    
+                    <!-- FORMULARIO AGREGAR DELEGADO (Con opción de pareja para AGH y UNICEF) -->
+                    <div id="addNewDelegateDiv" class="gridDiv totalHidden">
+                        <label>Nombre del Delegado</label>
+                        <input id="newDelegateName" type="text">
+
+                        <div id="newPairContainer" class="totalHidden" style="flex-direction: column; align-items: center; width: 100%; gap: 10px; margin: 10px 0;">
+                            <label class="pairCheckboxLabel">
+                                <input type="checkbox" id="newIsPairCheckbox" class="cicCheckbox">
+                                <span>Inscribir en pareja (Costo x2)</span>
+                            </label>
+                            <label id="newDelegateName2Label" class="totalHidden">Nombre del Segundo Delegado</label>
+                            <input id="newDelegateName2" type="text" class="totalHidden" style="margin: 0 auto;">
+                        </div>
+
+                        <label>Posiciones disponibles</label>
+                        <button id="cargoCatalogOpenButton" type="button" class="chooseCountry">Escoger una
+                            posición...</button>
+                        <button id="confirmNewDelegate" type="button" class="chooseCountry">Confirmar</button>
+                    </div>
+
+                    <!-- FORMULARIO EDITAR DELEGADO (Con opción de pareja para AGH y UNICEF) -->
+                    <div id="editDelegateDiv" class="gridDiv totalHidden">
+                        <label><u>Editar Cupo</u></label>
+                        <label>Nombre del Delegado</label>
+                        <input id="editDelegateName" type="text">
+
+                        <div id="editPairContainer" class="totalHidden" style="flex-direction: column; align-items: center; width: 100%; gap: 10px; margin: 10px 0;">
+                            <label class="pairCheckboxLabel">
+                                <input type="checkbox" id="editIsPairCheckbox" class="cicCheckbox">
+                                <span>Inscribir en pareja (Costo x2)</span>
+                            </label>
+                            <label id="editDelegateName2Label" class="totalHidden">Nombre del Segundo Delegado</label>
+                            <input id="editDelegateName2" type="text" class="totalHidden" style="margin: 0 auto;">
+                        </div>
+
+                        <label>Posiciones disponibles</label>
+                        <button id="editCargoCatalogOpenButton" type="button" class="chooseCountry">Escoger una
+                            posición...</button>
+                        <button id="confirmEditDelegate" type="button" class="chooseCountry">Confirmar</button>
+                        <button id="removeDelegate" type="button" class="chooseCountry">Borrar Cupo</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="textSection2">
+        <h1>Inscribir Faculties</h1>
+        <div class="inscribirMisc">
+            <label>Tus Faculties</label>
+            <div id="facultyGrid" class="miscGrid miscGridTwoC">
+                <div class="miscGridHeader">Nombre</div>
+                <div class="miscGridHeader">Contacto</div>
+            </div>
+            <button id="addFacultyButton">Agregar un Faculty</button>
+
+            <div id="facultyFormDiv" class="inscribirMisc totalHidden">
+                <label id="facultyNameLabel">Nombre y Apellido</label>
+                <input id="facultyName" type="text">
+                <label id="facultyContactLabel">Número de telefono</label>
+                <input id="facultyContact" type="text" placeholder="p. ej. 0412-1234567">
+                <button id="facultySaveEdit">Guardar</button>
+                <button id="facultyDelete">Borrar</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="textSection">
+        <h1>Inscribir Observadores</h1>
+        <div class="inscribirMisc">
+            <label>Tus Observadores</label>
+            <div id="observadorGrid" class="miscGrid">
+                <div class="miscGridHeader">Nombre</div>
+            </div>
+            <button id="addObservadorButton">Agregar un Observador</button>
+
+            <div id="observadorFormDiv" class="inscribirMisc totalHidden">
+                <label id="observadorNameLabel">Nombre y Apellido</label>
+                <input id="observadorName" type="text">
+                <button id="observadorSaveEdit">Guardar</button>
+                <button id="observadorDelete">Borrar</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="textSection2">
+        <h1>Matrícula</h1>
+        <div class="factura">
+            <div class="facturaGrid">
+                <div>
+                    <img src="assets/down.png" class="dropdownButton">
+                    <p>Cantidad Total de Delegados</p>
+                </div>
+                <p></p>
+                <p id="delegateTotal">0</p>
+            </div>
+            <div class="facturaDelegates">
+                <div class="facturaSubGrid">
+                    <div>
+                        <img src="assets/down.png" class="dropdownButton clicked">
+                        <p>Crisis</p>
+                    </div>
+                    <p></p>
+                    <p data-id="0" class="delegateCounter">0</p>
+                </div>
+                <div id="crisisFacturaList" class="facturaDelegateList totalHidden" data-id="0">
+                </div>
+
+                <div class="facturaSubGrid">
+                    <div>
+                        <img src="assets/down.png" class="dropdownButton clicked">
+                        <p>IPCC</p>
+                    </div>
+                    <p></p>
+                    <p data-id="1" class="delegateCounter">0</p>
+                </div>
+                <div id="ipccFacturaList" class="facturaDelegateList totalHidden" data-id="1">
+                </div>
+
+                <div class="facturaSubGrid">
+                    <div>
+                        <img src="assets/down.png" class="dropdownButton clicked">
+                        <p>AGH</p>
+                    </div>
+                    <p></p>
+                    <p data-id="2" class="delegateCounter">0</p>
+                </div>
+                <div id="aghFacturaList" class="facturaDelegateList totalHidden" data-id="2">
+                </div>
+
+                <div class="facturaSubGrid">
+                    <div>
+                        <img src="assets/down.png" class="dropdownButton clicked">
+                        <p>ILO</p>
+                    </div>
+                    <p></p>
+                    <p data-id="3" class="delegateCounter">0</p>
+                </div>
+                <div id="iloFacturaList" class="facturaDelegateList totalHidden" data-id="3">
+                </div>
+
+                <div class="facturaSubGrid">
+                    <div>
+                        <img src="assets/down.png" class="dropdownButton clicked">
+                        <p>Legal</p>
+                    </div>
+                    <p></p>
+                    <p data-id="4" class="delegateCounter">0</p>
+                </div>
+                <div id="legalFacturaList" class="facturaDelegateList totalHidden" data-id="4">
+                </div>
+
+                <div class="facturaSubGrid">
+                    <div>
+                        <img src="assets/down.png" class="dropdownButton clicked">
+                        <p>UNICEF</p>
+                    </div>
+                    <p></p>
+                    <p data-id="5" class="delegateCounter">0</p>
+                </div>
+                <div id="unicefFacturaList" class="facturaDelegateList totalHidden" data-id="5">
+                </div>
+            </div>
+            <div class="facturaTotal">
+                <p>Total</p>
+                <p></p>
+                <p id="mathDelegates">0 x $8 = $0</p>
+            </div>
+            <div class="facturaGrid" id="correct">
+                <div>
+                    <img src="assets/down.png" class="dropdownButton">
+                    <p>Cantidad Total de Faculties</p>
+                </div>
+                <p></p>
+                <p id="facultiesTotalText">0</p>
+            </div>
+            <div class="facturaDelegates" id="correct">
+                <div class="facturaDelegateList" data-id="fac">
+                </div>
+            </div>
+            <div class="facturaTotal">
+                <p>Total</p>
+                <p></p>
+                <p id="mathFaculties">0 x $8 = $0</p>
+            </div>
+
+            <div class="facturaGrid">
+                <div>
+                    <img src="assets/down.png" class="dropdownButton">
+                    <p>Cantidad Total de Observadores</p>
+                </div>
+                <p></p>
+                <p id="observadoresTotalText">0</p>
+            </div>
+            <div class="facturaDelegates" id="correct">
+                <div class="facturaDelegateList" data-id="obs">
+                </div>
+            </div>
+
+            <div class="facturaTotal">
+                <p>Total</p>
+                <p></p>
+                <p id="mathObservadores">0 x $8 = $0</p>
+            </div>
+
+            <div class="facturaTotal">
+                <p>Costo Total de la Matricula</p>
+                <p></p>
+                <p id="totalMatricula">$0</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="textSection">
+        <a href="_blank" class="studyGuideLink"><mark>Guías de Estudio</mark></a>
+    </div>
+
+    <script src="dashboard.js"></script>
+</body>
+
+</html>

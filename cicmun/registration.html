@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>CIC Model United Nations</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="index.css" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="assets/icon.ico">
+
+    
+</head>
+
+<body>
+    <div id="alert" class="popup hidden">
+        <div class="alert1">
+            <h1 id="errorTitle">Error</h1>
+            <p id="errorText">Las contraseñas no coinciden!</p>
+            <button class="acceptButton" id="acceptButton">Aceptar</button>
+        </div>
+    </div>
+    <div class="flex flexCenterH flexCenterV whiteBackground header">
+    
+        <div style="width: 80%;">
+            <img src="assets/logo.png" style="padding: 2%; margin-left: 10%;" width="25%">
+        </div>
+    
+        <div style="justify-content: right; width: 180%; gap: 5%; margin-right: 5%  ;" class="flex flexCenterV bold">
+            <a class="homebarLink" href="index.html"><mark>Home</mark></a>
+            <a class="homebarLink" href="about-us.html"><mark>About us</mark></a>
+            <a class="homebarLink" href="comites.html"><mark>Committees</mark></a>
+            <a class="homebarLink" href="registration.html"><mark>Registration</mark></a>
+            <a class="homebarLink" href="login.html"><mark>Log In</mark></a>
+        </div>
+    
+    </div>
+    <div class="flex flexCenterV distributeSpaceAround"
+        style="background-color: gray;height: 400px;background-image: url(assets/background.JPG); background-size: cover; background-position: 100% 15%;">
+        <div class="flex flexCenterH" style="width: 50%;">
+            <img style="border-style: none;">
+        </div>
+        <div class="flex flexCenterH whiteBackground" style="transform: translateY(-80%); width: 70%;">
+            <p class="bold blue2" style="font-size: 220%; margin-top: 2%; margin-bottom: 2%;">Create an account to
+                participate in CICMUN 2027!</p>
+        </div>
+    </div>
+    <div class="titleSection">
+        <p class="outerLabel" style="margin-bottom: 0;">Create an account</p>
+        <a href="login.html" class="outerLabel loginRedirect" style="font-size: 120%; margin-top: 0;"><mark>or Log
+                in</mark></a>
+    </div>
+    <div class="registrationForm">
+        <form id="form" class="registrationForm">
+            <label>Tipo de cuenta</label>
+            <select id="accType" class="accountType">
+                <option value="del">Delegación</option>
+                <option value="ind">Independiente</option>
+            </select>
+            <label>Correo</label>
+            <input required id="email" type="email">
+            <label>Nombre del Faculty</label>
+            <input required id="facultyName" type="name">
+            <label>Nombre del Colegio</label>
+            <input required id="schoolName" type="name">
+            <label>Nombre de la Delegacion</label>
+            <input required id="delegationName" type="name">
+            <label>Contraseña</label>
+            <input required id="password" type="password">
+            <label>Confirmar su Contraseña</label>
+            <input required id="verifyPassword" type="password">
+
+            <button type="button" id="submitButton">Finalizar</button>
+
+        </form>
+    </div>
+
+
+    <script src="registration.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,1419 @@
+@import url('https://cdn.jsdelivr.net/npm/@fontsource/poppins@5.3.0/index.css');
+
+* {
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --blue1: #192639;
+    --blue2: #1e2e50;
+    --blue3: #304779;
+    --blue4: #8eb4e3;
+    --blue5: #d8e0f3;
+
+    --brown1: #3a231d;
+    --brown2: #6a4d3d;
+    --brown3: #9c7b5a;
+    --brown4: #c8b89e;
+
+    --beige: #ab8d68;
+    --white: #f6f5e0;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+.flex {
+    display: flex;
+}
+
+.italics {
+    font-style: italic;
+}
+
+.white {
+    color: var(--white);
+}
+
+.blue2 {
+    color: var(--blue2);
+}
+
+.blue3 {
+    color: var(--blue3);
+}
+
+.blue4 {
+    color: var(--blue4);
+}
+
+.blue5 {
+    color: var(--blue5);
+}
+
+.brown1 {
+    color: var(--brown1);
+}
+
+.brown2 {
+    color: var(--brown2);
+}
+
+.brown3 {
+    color: var(--brown3);
+}
+
+.brown4 {
+    color: var(--brown4);
+}
+
+.beige {
+    color: var(--beige);
+}
+
+.whiteBackground {
+    background-color: var(--white);
+}
+
+.blueBackground {
+    background-color: var(--blue2);
+}
+
+.flexCenterH {
+    justify-content: center;
+}
+
+.flexCenterV {
+    align-items: center;
+}
+
+.distributeSpaceAround {
+    justify-content: space-around;
+}
+
+.header {
+    padding-top: 1%;
+    padding-left: 2%;
+    padding-right: 2%;
+    padding-bottom: 0.2%;
+    font-weight: bold;
+    font-size: 150%;
+}
+
+.bold {
+    font-weight: bold;
+}
+
+.socialMedia {
+    color: var(--white);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.socialMedia img {
+    width: 100%;
+    height: auto;
+    display: block;
+    filter: contrast(100%);
+    transition: filter 500ms ease, color 500ms ease;
+}
+
+.socialMedia img:hover {
+    filter: contrast(20%);
+}
+
+@keyframes contrast {}
+
+.textSection,
+.textSection2 {
+    flex-direction: column;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    margin-top: 1%;
+    font-size: 280%;
+    padding-top: 1%;
+    padding-bottom: 1%;
+}
+
+.textSection {
+    background-color: var(--white);
+    color: var(--blue2);
+}
+
+.textSection2 {
+    background-color: var(--blue2);
+    color: var(--white);
+}
+
+.textSection2 h1,
+.textSection h1 {
+    font-size: 120%;
+}
+
+.textSection2 table {
+    background-color: var(--white);
+    color: var(--blue2);
+    width: 85%;
+    font-size: 75%;
+}
+
+.textSection table {
+    background-color: var(--blue2);
+    color: var(--white);
+    width: 85%;
+    font-size: 75%;
+}
+
+.textSection2 table th {
+    text-align: right;
+    width: 45%;
+}
+
+.textSection2 table td {
+    text-align: left;
+    width: 45%;
+}
+
+.textSection2 table tr .divisor {
+    text-align: center;
+    width: 10%;
+}
+
+.homebarLink {
+    text-decoration: none;
+    color: var(--blue2);
+}
+
+.homebarLink:link {
+    animation: unhover 500ms ease 0s 1 normal forwards;
+}
+
+.homebarLink:hover {
+    animation: hover 500ms ease 0s 1 normal forwards;
+}
+
+.homebarLink mark {
+    background-color: var(--white);
+    color: var(--blue2);
+    transition: background-color 500ms ease, color 500ms ease;
+}
+
+.homebarLink mark:hover {
+    background-color: var(--blue2);
+    color: var(--white);
+}
+
+.outerLabel {
+    text-align: center;
+    font-size: 280%;
+}
+
+/* ==========================================================================
+   SECCIONES DE STAFF (about-us.html) - OPTIMIZADO PARA LECTURA CÓMODA
+   ========================================================================== */
+
+.textImageSection {
+    flex-direction: column;
+    background-color: var(--white);
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: var(--blue2);
+    margin-top: 0%;
+    padding: 3rem 1.5rem;
+}
+
+.textImageSection2 {
+    flex-direction: column;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    background-color: var(--blue2);
+    color: var(--white);
+    margin-top: 0;
+    padding: 3rem 1.5rem;
+}
+
+.textImageSection h3,
+.textImageSection2 h3 {
+    margin-top: 0;
+    margin-bottom: 0.25rem;
+    font-size: clamp(1.75rem, 2.5vw, 2.5rem);
+}
+
+.textImageSection > p,
+.textImageSection2 > p {
+    margin-top: 0;
+    margin-bottom: 2rem;
+    font-size: clamp(1.2rem, 1.6vw, 1.6rem);
+    opacity: 0.9;
+}
+
+.textImage {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 1120px;
+    width: 90%;
+    margin: 0 auto;
+    gap: 3rem;
+}
+
+.textImage img {
+    width: clamp(230px, 22vw, 310px);
+    height: clamp(270px, 26vw, 360px);
+    object-fit: cover;
+    flex-shrink: 0;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+.textImageSection .textImage p,
+.textImageSection2 .textImage p {
+    flex: 1;
+    font-size: clamp(1.05rem, 1.2vw, 1.25rem) !important;
+    line-height: 1.75 !important;
+    font-weight: 400 !important;
+    text-align: justify;
+    margin: 0;
+}
+
+/* ========================================================================== */
+
+.registrationForm {
+    flex-direction: column;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    background-color: var(--blue2);
+    color: var(--white);
+    margin-top: 0;
+    font-size: 280%;
+    padding-top: 1%;
+    padding-bottom: 1%;
+}
+
+.registrationForm input {
+    margin-bottom: 8%;
+    border: none;
+    border-bottom: 2px solid var(--white);
+    background-color: var(--blue2);
+    color: var(--white);
+    transition: background-color 500ms ease, color 500ms ease;
+}
+
+.registrationForm input:focus {
+    background-color: var(--blue1);
+    outline: none;
+}
+
+.registrationForm label {
+    font-size: 20%;
+}
+
+.registrationForm button {
+    border-radius: 0;
+    color: var(--white);
+    background-color: var(--blue1);
+    border: 0;
+    font-size: 20%;
+    transition: background-color 500ms ease, color 500ms ease;
+}
+
+.registrationForm button:hover {
+    background-color: var(--white);
+    color: var(--blue1);
+    cursor: pointer;
+}
+
+.popup,
+.superPopup {
+    backdrop-filter: blur(2px);
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.superPopup {
+    z-index: 200;
+}
+
+/* ==========================================================================
+   INICIO: CARRUSEL DE COMITÉS Y FICHA DE DESCRIPCIÓN (comites.html)
+   ========================================================================== */
+
+.carouselContainer {
+    position: relative;
+    width: 90%;
+    height: 360px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0.5rem auto;
+}
+
+.carouselWheel {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.committeeCard {
+    position: absolute;
+    width: 310px;
+    height: 310px;
+    background-color: #ffffff;
+    border: 5px solid var(--beige);
+    padding: 1.5rem;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 500ms ease;
+    opacity: 0;
+    transform: scale(0.5);
+    z-index: 0;
+    pointer-events: none;
+}
+
+.committeeCard img {
+    width: 85%;
+    height: 85%;
+    object-fit: contain;
+}
+
+.committeeCard.active {
+    opacity: 1;
+    transform: translateX(0) scale(1);
+    filter: brightness(100%);
+    z-index: 10;
+    pointer-events: auto;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.55);
+}
+
+.committeeCard.prev {
+    opacity: 0.85;
+    transform: translateX(-290px) scale(0.78);
+    filter: brightness(45%);
+    z-index: 5;
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+.committeeCard.next {
+    opacity: 0.85;
+    transform: translateX(290px) scale(0.78);
+    filter: brightness(45%);
+    z-index: 5;
+    pointer-events: auto;
+    cursor: pointer;
+}
+
+.carouselBtn {
+    position: absolute;
+    z-index: 20;
+    background-color: var(--blue1);
+    color: var(--white);
+    border: 2px solid var(--white);
+    font-size: 1.5rem;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 300ms ease, color 300ms ease;
+}
+
+.carouselBtn:hover {
+    background-color: var(--white);
+    color: var(--blue1);
+}
+
+.prevBtn {
+    left: 4%;
+}
+
+.nextBtn {
+    right: 4%;
+}
+
+.carouselDots {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 1.5rem;
+}
+
+.dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.35);
+    cursor: pointer;
+    transition: all 300ms ease;
+}
+
+.dot.activeDot {
+    background-color: var(--white);
+    transform: scale(1.25);
+}
+
+.committeeDetailsSection {
+    margin-top: 0;
+    padding: 3rem 10%;
+    min-height: 380px;
+}
+
+.committeeInfoBox {
+    max-width: 950px;
+    width: 100%;
+    transition: opacity 200ms ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.committeeBadge {
+    background-color: var(--blue2);
+    color: var(--white);
+    font-size: 0.95rem;
+    padding: 0.35rem 1.1rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 0.8rem;
+}
+
+.committeeInfoBox h2 {
+    font-size: 2.2rem;
+    margin: 0.2rem 0;
+    color: var(--blue2);
+}
+
+.committeeTopic {
+    font-size: 1.35rem;
+    color: var(--brown2);
+    margin: 0.4rem 0 1rem 0;
+    font-weight: bold;
+}
+
+.committeeDias {
+    font-size: 1.05rem;
+    font-weight: normal;
+    color: var(--blue1);
+    background-color: rgba(25, 38, 57, 0.08);
+    padding: 0.5rem 1.2rem;
+    border-left: 4px solid var(--beige);
+    margin-bottom: 1.5rem;
+}
+
+.committeeSynopsis {
+    font-size: 1.1rem;
+    font-weight: normal;
+    line-height: 1.75;
+    text-align: justify;
+    color: var(--blue1);
+    margin: 0;
+}
+
+/* ==========================================================================
+   FIN: CARRUSEL DE COMITÉS Y FICHA DE DESCRIPCIÓN
+   ========================================================================== */
+
+.alert1,
+.alert2 {
+    padding-top: 2em;
+    padding-left: 1em;
+    padding-right: 1em;
+    padding-bottom: 3em;
+    text-align: center;
+}
+
+.alert1 {
+    background-color: var(--white);
+    width: 40%;
+    position: relative;
+}
+
+.alert1 h1 {
+    font-size: 240%;
+}
+
+.alert1 p {
+    font-size: 120%;
+}
+
+.alert1 .acceptButton,
+.optionButton {
+    position: relative;
+    border-radius: 0;
+    color: var(--white);
+    background-color: var(--blue1);
+    font-size: 120%;
+    border: var(--blue1) 1px solid;
+    transition: background-color 500ms ease, color 500ms ease;
+}
+
+.optionButton {
+    font-size: 160%;
+    width: 4em;
+    height: 2em;
+}
+
+.optionButtonDiv {
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+
+.alert1 .acceptButton:hover,
+.optionButton:hover {
+    background-color: var(--white);
+    color: var(--blue1);
+    cursor: pointer;
+}
+
+.alert2 {
+    border: var(--blue2) 1rem solid;
+    background-color: white;
+    width: 70%;
+    height: 70%;
+    position: relative;
+    overflow: auto;
+}
+
+.alert2 .acceptButton {
+    position: relative;
+    padding: 0.5em 2em;
+    border-radius: 0;
+    color: white;
+    background-color: var(--blue1);
+    font-size: 120%;
+    border: var(--blue1) 1px solid;
+    transition: background-color 500ms ease, color 500ms ease;
+}
+
+.alert2 button:hover {
+    background-color: white;
+    color: var(--blue1);
+    cursor: pointer;
+}
+
+.accountType {
+    font-size: 15%;
+    padding: 0;
+    text-align: center;
+    color: var(--white);
+    background-color: rgba(0, 0, 0, 0);
+    border: rgba(0, 0, 0, 0) 2px solid;
+    border-bottom: var(--white) 2px solid;
+    transition: all 250ms ease;
+    margin-bottom: 3%;
+}
+
+.accountType:hover {
+    cursor: pointer;
+}
+
+.titleSection {
+    text-align: center;
+    margin-bottom: 2%;
+}
+
+.loginRedirect {
+    text-decoration: none;
+    color: black;
+}
+
+.loginRedirect mark {
+    transition: background-color 500ms ease, color 500ms ease;
+    background-color: white;
+}
+
+.loginRedirect mark:hover {
+    transition: background-color 500ms ease, color 500ms ease;
+    background-color: var(--blue2);
+    color: white;
+}
+
+/* ==========================================================================
+   PANEL DE INSCRIPCIÓN A COMITÉS (dashboard.html)
+   ========================================================================== */
+
+.gridContainer {
+    display: grid;
+    width: 85%;
+    grid-template-columns: 7fr 10fr;
+    align-items: stretch;
+    justify-content: space-around;
+    background-color: var(--blue2);
+    gap: 5px;
+}
+
+.gridInnerContainer {
+    display: grid;
+    width: 100%;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
+    background-color: var(--blue2);
+    justify-content: stretch;
+    gap: 10px;
+}
+
+.gridInnerContainer div {
+    background-color: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 0.75rem 0;
+    transition: color 500ms ease;
+}
+
+.gridInnerContainer div:hover {
+    color: var(--blue4);
+    cursor: pointer;
+}
+
+.gridInnerContainer div img {
+    object-fit: cover;
+    height: auto;
+    width: 75%;
+}
+
+.gridContainer div p {
+    margin: 0;
+}
+
+.col {
+    background-color: var(--blue2);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+}
+
+.comiteForm {
+    color: black;
+    background-color: white;
+    flex: 1;
+    width: 100%;
+    min-height: 420px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 2rem 1.25rem;
+    box-sizing: border-box;
+}
+
+.gridDiv {
+    color: black;
+    background-color: white;
+    height: auto;
+    gap: 0.75rem;
+    width: 85%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.comiteForm input[type="text"] {
+    width: 75%;
+    max-width: 340px;
+    font-size: 1rem;
+    padding: 0.45rem 0.65rem;
+    border: 1.5px solid var(--blue2);
+    text-align: center;
+}
+
+.comiteForm label {
+    font-size: 1.25rem;
+    margin-top: 0.25rem;
+}
+
+.quantityDiv {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.quantityDiv button {
+    width: 2rem;
+    height: 2rem;
+}
+
+.gridCupos {
+    display: grid;
+    width: 100%;
+    border: black 1px solid;
+    grid-template-columns: 1fr 1fr;
+    justify-content: center;
+}
+
+.gridCupos * {
+    border: black 1px solid;
+    padding: 0.45rem 0.5rem;
+}
+
+.gridCupos .header {
+    background-color: lightgray;
+    font-size: 0.95rem;
+}
+
+.gridCupos p {
+    font-size: 0.9rem;
+    line-height: 1.35;
+}
+
+.divisor {
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.addNewDelegate,
+.inscribirMisc button {
+    width: 75%;
+    max-width: 340px;
+    padding: 0.55rem 1rem;
+    border: 1.5px solid var(--blue2);
+    font-size: 1rem;
+    background-color: var(--blue2);
+    color: white;
+    transition: 300ms ease background-color, 300ms ease color;
+}
+
+.addNewDelegate:hover,
+.inscribirMisc button:hover {
+    background-color: white;
+    color: var(--blue2);
+    cursor: pointer;
+}
+
+.unavailable {
+    transition: none !important;
+}
+
+.chooseCountry {
+    width: 75%;
+    max-width: 340px;
+    padding: 0.55rem 1rem;
+    border: 1.5px solid var(--blue2);
+    font-size: 1rem;
+    background-color: var(--blue2);
+    color: white;
+    transition: 300ms ease background-color, 300ms ease color;
+}
+
+.chooseCountry:hover {
+    background-color: white;
+    color: var(--blue2);
+    cursor: pointer;
+}
+
+.unavailable:hover {
+    color: white;
+    background-color: var(--blue2);
+    cursor: not-allowed;
+}
+
+.gridCargos {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 5px;
+}
+
+.gridCargos div {
+    display: flex;
+    justify-content: center;
+    border: black solid 1px;
+    padding: 1em 0;
+    align-items: center;
+    font-weight: bold;
+    transition: background-color 500ms ease, color 500ms ease;
+}
+
+.inscribirMisc {
+    color: black;
+    width: 85%;
+    height: auto;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+    padding: 2rem 1rem;
+}
+
+.inscribirMisc label {
+    font-size: 1.35rem;
+}
+
+.inscribirMisc input {
+    width: 35%;
+    font-size: 1.15rem;
+    padding: 0.4rem 0.6rem;
+}
+
+.inscribirMisc button {
+    width: 35%;
+}
+
+.miscGrid {
+    background-color: black;
+    font-size: 1rem;
+    width: 35%;
+    gap: 2px;
+    border: 2px black solid;
+    display: grid;
+    margin-bottom: 1rem;
+}
+
+.miscGridTwoC {
+    grid-template-columns: 1fr 1fr;
+    width: 55%;
+}
+
+.miscGrid div {
+    background-color: white;
+    padding: 0.45rem;
+    transition: all ease 500ms;
+}
+
+.miscGrid .clickable:hover {
+    color: white;
+    background-color: var(--blue2);
+    cursor: pointer;
+}
+
+.miscGrid .miscGridHeader {
+    background-color: #dddddd;
+}
+
+.gridCargos div p {
+    align-content: center;
+}
+
+.gridCargos div:hover {
+    border: black solid 1px;
+    background-color: var(--blue3);
+    color: white;
+    cursor: pointer;
+}
+
+.owned {
+    background-color: var(--blue1);
+    color: white;
+    transition: none;
+}
+
+.owned:hover {
+    background-color: var(--blue1) !important;
+    color: white !important;
+    cursor: not-allowed !important;
+}
+
+.yours,
+.eligible {
+    background-color: #0e713b;
+    color: white;
+    transition: none;
+}
+
+.unchoosable {
+    background-color: gray;
+    color: white;
+    transition: none !important;
+}
+
+.unchoosable:hover {
+    background-color: gray !important;
+    color: white;
+    cursor: not-allowed !important;
+}
+
+.yours:hover {
+    background-color: #0e713b !important;
+    color: white !important;
+    cursor: not-allowed !important;
+}
+
+.eligible {
+    transition: background-color 500ms ease, color 500ms ease;
+}
+
+.eligible:hover {
+    background-color: var(--blue2) !important;
+    color: white !important;
+    cursor: pointer;
+}
+
+.factura {
+    background-color: var(--white);
+    color: var(--blue2);
+    width: 85%;
+}
+
+.facturaGrid,
+.facturaSubGrid,
+.facturaDelegateList,
+.facturaTotal {
+    display: grid;
+    border-bottom: black 1px solid;
+    grid-template-columns: 3fr 1fr 3fr;
+}
+
+.facturaSubGrid p,
+.facturaDelegateList p {
+    font-size: 60%;
+}
+
+.facturaSubGrid div,
+.facturaDelegateList div,
+.facturaGrid div,
+.facturaTotal div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.facturaSubGrid div img,
+.facturaGrid div img,
+.facturaTotal div img {
+    width: 4%;
+    height: max-content;
+}
+
+.facturaGrid p,
+.facturaTotal p {
+    font-size: 70%;
+}
+
+.studyGuideLink {
+    text-decoration: none;
+}
+
+.studyGuideLink mark {
+    font-size: 120%;
+    background-color: var(--white);
+    color: var(--blue2);
+    transition: background-color 500ms ease;
+}
+
+.dropdownButton {
+    transform: rotateZ(0deg);
+    transition: transform ease 500ms;
+}
+
+.dropdownButton:hover {
+    transform: rotateZ(-90deg);
+    cursor: pointer;
+}
+
+.dropdownButton.clicked {
+    transform: rotateZ(-90deg);
+}
+
+.studyGuideLink mark:hover {
+    background-color: var(--blue2);
+    color: var(--white);
+    cursor: pointer;
+}
+
+.hidden {
+    visibility: hidden;
+}
+
+.totalHidden {
+    display: none !important;
+}
+
+#comiteButtonDiv img,
+#comiteButtonDiv p {
+    pointer-events: none;
+}
+
+.highlightName {
+    transition: all 500ms ease;
+}
+
+.highlightName:hover {
+    background-color: var(--blue2);
+    color: white;
+    cursor: pointer;
+}
+
+@keyframes hover {
+    from {
+        color: var(--blue2);
+    }
+    to {
+        color: var(--white);
+    }
+}
+
+@keyframes unhover {
+    from {
+        color: var(--white);
+    }
+    to {
+        color: var(--blue2);
+    }
+}
+
+.pairCheckboxLabel {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    padding: 0.45rem 1rem;
+    border: 2px solid #1f3057;
+    background-color: #ffffff;
+    color: #1f3057;
+    font-size: 0.95rem !important;
+    font-weight: bold;
+    transition: all 200ms ease;
+    user-select: none;
+}
+
+.pairCheckboxLabel:hover {
+    background-color: #eef2f9;
+}
+
+.cicCheckbox {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 18px !important;
+    height: 18px !important;
+    min-width: 18px;
+    border: 2px solid #1f3057;
+    background-color: #ffffff;
+    cursor: pointer;
+    display: grid;
+    place-content: center;
+    margin: 0 !important;
+    padding: 0 !important;
+}
+
+.cicCheckbox:checked {
+    background-color: #1f3057;
+}
+
+.cicCheckbox:checked::before {
+    content: "✓";
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: bold;
+    line-height: 1;
+}
+
+/* ==========================================================================
+   INICIO: CONFIGURACIÓN RESPONSIVE (Laptops con escala 150%, Tablets y Móviles)
+   ========================================================================== */
+
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+img, iframe {
+    max-width: 100%;
+}
+
+/* 1. Laptops medianas y pantallas con escala 125% - 150% (hasta 1440px) */
+@media (max-width: 1440px) {
+    .header {
+        font-size: 115%;
+    }
+
+    .distributeSpaceAround > div:last-child {
+        width: 75% !important;
+        transform: translateY(-50%) !important;
+    }
+
+    .distributeSpaceAround p {
+        font-size: 165% !important;
+    }
+
+    .textSection,
+    .textSection2,
+    .registrationForm,
+    .outerLabel {
+        font-size: 185%;
+    }
+
+    .registrationForm {
+        padding-top: 2.5rem;
+        padding-bottom: 2.5rem;
+    }
+
+    .registrationForm label {
+        font-size: 1.05rem;
+        margin-bottom: 0.35rem;
+    }
+
+    .registrationForm input {
+        width: 280px;
+        font-size: 1rem;
+        padding: 0.35rem 0.5rem;
+        margin-bottom: 1.4rem;
+    }
+
+    .accountType {
+        font-size: 1rem;
+        padding: 0.3rem 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .registrationForm button {
+        font-size: 1.05rem;
+        padding: 0.55rem 2.2rem;
+        margin-top: 0.5rem;
+    }
+
+    .inscribirMisc input,
+    .inscribirMisc button {
+        width: 50%;
+    }
+
+    .carouselContainer {
+        height: 300px;
+    }
+
+    .committeeCard {
+        width: 240px;
+        height: 240px;
+    }
+
+    .committeeCard.prev {
+        transform: translateX(-220px) scale(0.75);
+    }
+
+    .committeeCard.next {
+        transform: translateX(220px) scale(0.75);
+    }
+}
+
+/* 2. Tablets y pantallas divididas (hasta 1024px) */
+@media (max-width: 1024px) {
+    .textSection,
+    .textSection2,
+    .registrationForm,
+    .outerLabel {
+        font-size: 150%;
+    }
+
+    .textImage {
+        flex-direction: column;
+        gap: 1.5rem;
+    }
+
+    .textImage img {
+        width: 260px;
+        height: 290px;
+    }
+
+    .textImageSection2 .textImage {
+        flex-direction: column-reverse;
+    }
+
+    .gridContainer {
+        grid-template-columns: 1fr;
+        width: 95%;
+    }
+
+    .gridInnerContainer {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-rows: auto;
+    }
+
+    .committeeCard {
+        width: 240px;
+        height: 240px;
+    }
+
+    .committeeCard.prev {
+        transform: translateX(-180px) scale(0.75);
+    }
+
+    .committeeCard.next {
+        transform: translateX(180px) scale(0.75);
+    }
+
+    .alert1 {
+        width: 75%;
+    }
+
+    .alert2 {
+        width: 90%;
+    }
+
+    .gridCargos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* 3. Celulares (hasta 768px) */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        padding: 1rem 0.5rem;
+        gap: 0.8rem;
+        font-size: 100%;
+    }
+
+    .header > div {
+        width: 100% !important;
+        justify-content: center !important;
+        margin: 0 !important;
+        flex-wrap: wrap;
+        gap: 10px !important;
+    }
+
+    .header img {
+        width: 140px !important;
+        margin: 0 auto !important;
+        display: block;
+    }
+
+    .distributeSpaceAround {
+        height: 260px !important;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .distributeSpaceAround > div:first-child {
+        display: none;
+    }
+
+    .distributeSpaceAround > div:last-child {
+        width: 90% !important;
+        transform: none !important;
+        padding: 0.5rem;
+        text-align: center;
+    }
+
+    .distributeSpaceAround p {
+        font-size: 140% !important;
+    }
+
+    .textSection,
+    .textSection2,
+    .registrationForm,
+    .outerLabel {
+        font-size: 120%;
+        padding: 1.5rem 0.8rem;
+    }
+
+    iframe {
+        width: 95% !important;
+        height: 380px !important;
+    }
+
+    .socialMedia {
+        width: 55px !important;
+    }
+
+    .registrationForm label,
+    .registrationForm button,
+    .accountType {
+        font-size: 90%;
+    }
+
+    .registrationForm input,
+    .accountType {
+        width: 80%;
+        font-size: 85%;
+    }
+
+    .carouselContainer {
+        height: 270px;
+    }
+
+    .committeeCard {
+        width: 210px;
+        height: 210px;
+    }
+
+    .committeeCard.prev,
+    .committeeCard.next {
+        opacity: 0;
+        pointer-events: none;
+    }
+
+    .prevBtn {
+        left: 0;
+    }
+
+    .nextBtn {
+        right: 0;
+    }
+
+    .gridInnerContainer {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .col {
+        padding: 1rem;
+    }
+
+    .comiteForm label,
+    .inscribirMisc label {
+        font-size: 1.15rem;
+    }
+
+    .comiteForm input[type="text"],
+    .inscribirMisc input,
+    .inscribirMisc button,
+    .addNewDelegate,
+    .chooseCountry,
+    .miscGrid,
+    .miscGridTwoC {
+        width: 90%;
+        font-size: 0.95rem;
+    }
+
+    .gridCupos p,
+    .facturaGrid p,
+    .facturaTotal p,
+    .facturaSubGrid p,
+    .facturaDelegateList p {
+        font-size: 0.85rem;
+    }
+
+    .textSection2 table {
+        width: 95%;
+        font-size: 0.85rem;
+    }
+
+    .gridCargos {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==========================================================================
+   FIN: CONFIGURACIÓN RESPONSIVE
+   ========================================================================== */
