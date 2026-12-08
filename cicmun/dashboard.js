@@ -109,9 +109,9 @@ const observadorName = document.getElementById('observadorName');
 const observadorSaveEdit = document.getElementById('observadorSaveEdit');
 const observadorDelete = document.getElementById('observadorDelete');
 
-const DELEGATE_COST = 8;
-const FACULTY_COST = 8;
-const OBSERVER_COST = 8;
+const DELEGATE_COST = 9;
+const FACULTY_COST = 9;
+const OBSERVER_COST = 9;
 
 let mode = 'add';
 let facultyMode = 'add';
